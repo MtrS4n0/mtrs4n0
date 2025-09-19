@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+I'm a second year student at LAB University of applied sciences where I study information and communication technology.
+
 <!--
 **MtrS4n0/mtrs4n0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
